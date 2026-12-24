@@ -105,11 +105,11 @@ The shield plugs straight onto an Arduino Uno. The logic side sits on the left, 
 
 <table>
 <tr>
-<td width="50%"><img src="kicad/images/pcb_3d.png" alt="3D render of the shield"></td>
+<td width="50%"><img src="kicad/images/Screenshot_2.png" alt="3D render of the shield"></td>
 <td width="50%"><img src="kicad/images/pcb_both_layers.png" alt="Both copper layers of the shield"></td>
 </tr>
 <tr>
-<td valign="top"><sub><b>3D model.</b> The four TO-220 SCRs stand beside the supply and load terminals.</sub></td>
+<td valign="top"><sub><b>PCB Schematic view.</b> The four TO-220 SCRs stand beside the supply and load terminals.</sub></td>
 <td valign="top"><sub><b>Both copper layers.</b> The ground plane stops at the optocouplers, which straddle the isolation gap.</sub></td>
 </tr>
 </table>
