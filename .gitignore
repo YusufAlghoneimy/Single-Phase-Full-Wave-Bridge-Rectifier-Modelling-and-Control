@@ -1,0 +1,15 @@
+# Proteus
+*.pdsbak
+*.workspace
+
+# KiCad
+.history/
+*-backups/
+*.kicad_prl
+fp-info-cache
+~*.lck
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

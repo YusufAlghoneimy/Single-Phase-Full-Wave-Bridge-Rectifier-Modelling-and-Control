@@ -1,0 +1,16 @@
+ENEE502 ZCD + SCR bridge shield - revision 3.0 (2026-11-29), matches the hardware that worked in the lab
+
+Schematic
+- R9-R12 (MOC LED resistors): 180 -> 150 ohm (worst-case MOC3021 needs 15 mA)
+- Gate drive unchanged: 47 ohm + 1N4148 per SCR, 1 k gate-cathode (R1-R4)
+- JP1 "REF TIE" removed: -AC is NOT connected to Arduino GND (sides isolated by U1-U5)
+- All loop test points (TP1-TP6) removed and replaced by pin headers:
+    J3 PROBE AC    (1x4): 1 = +AC, 2 = -AC (scope ground clips), 3 = VOUT+, 4 = VOUT-   ->  Vo = CH1 - CH2
+    J4 PROBE LOGIC (1x3): 1 = ZCD (D2), 2 = GATE (D8), 3 = GND (scope ground clip)
+- Notes updated: 7.4 V rms source (7.2 V measured), firmware v5
+
+PCB
+- Rebuilt from the rev 3 schematic: Q1-Q4 are now TO-220 (BT151) footprints, potentiometer removed
+- Headers J3 (AC side, next to the load terminal) and J4 (Arduino side) replace the test-point loops
+- Autorouted, 0 unrouted connections, 0 DRC errors, AC/logic isolation gap kept (no copper crosses it)
+- Silkscreen: 7.4 V~, pin labels on both headers, T1-T4 marked on each SCR

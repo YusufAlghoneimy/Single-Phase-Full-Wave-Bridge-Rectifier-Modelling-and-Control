@@ -1,0 +1,16 @@
+Qty,References,Value,Description,Footprint
+4,D1 D2 D3 D4,1N4007,Rectifier diode,D_DO-41_SOD81_P7.62mm_Horizontal
+4,D5 D6 D7 D8,1N4148,Signal diode,D_DO-35_SOD27_P7.62mm_Horizontal
+1,J1,7.4 V AC IN,2-pin screw terminal 5.08 mm,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+1,J2,LOAD 33R 5W,2-pin screw terminal 5.08 mm (to 33 ohm 5 W load),"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+1,J3,PROBE AC,1x4 male pin header 2.54 mm,PinHeader_1x04_P2.54mm_Vertical
+1,J4,PROBE LOGIC,1x3 male pin header 2.54 mm,PinHeader_1x03_P2.54mm_Vertical
+4,Q1 Q2 Q3 Q4,BT151,SCR 500 V 12 A (TO-220),TO-220-3_Vertical
+4,R1 R2 R3 R4,1k,Gate-cathode resistor 1/4 W,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+4,R5 R6 R7 R8,47,Gate resistor 1/4 W,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+4,R9 R10 R11 R12,150,MOC LED resistor 1/4 W,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+2,R13 R14,330,ZCD LED resistor 1/4 W,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+1,R15,10k,ZCD pull-up 1/4 W,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+4,U1 U2 U3 U4,MOC3021,Opto-triac driver (DIP-6),DIP-6_W7.62mm
+1,U5,PC817,Optocoupler (DIP-4),DIP-4_W7.62mm
+1,(stacking),Arduino shield headers,"1x10, 1x8, 1x8, 1x6 stacking headers 2.54 mm",Arduino_UNO_R3

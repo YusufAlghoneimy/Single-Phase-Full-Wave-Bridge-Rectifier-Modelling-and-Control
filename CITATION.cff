@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Single Phase SCR Bridge Rectifier with Arduino Firing Angle Control"
+abstract: >-
+  A single phase fully controlled SCR bridge fired by an Arduino Uno. Includes the
+  zero crossing detector, interrupt driven firmware, Proteus simulation, KiCad
+  shield, oscilloscope results and project report.
+authors:
+  - {given-names: Yusuf Osama, family-names: Alghoneimy, affiliation: German International University}
+  - {given-names: Yahia, family-names: Amr, affiliation: German International University}
+  - {given-names: Ziad, family-names: Bahaa, affiliation: German International University}
+  - {given-names: Omar, family-names: Khashaba, affiliation: German International University}
+  - {given-names: Ahmed, family-names: Asser, affiliation: German International University}
+repository-code: "https://github.com/YusufAlghoneimy/Single-Phase-Full-Wave-Bridge-Rectifier-Modelling-and-Control"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords: [SCR, thyristor, controlled rectifier, firing angle control, zero crossing detector, power electronics, Arduino, Proteus, KiCad]

@@ -1,0 +1,12 @@
+* text=auto
+
+# Binary files: never touch line endings
+*.pdsprj binary
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+
+# Language statistics: the Arduino sketch is the source code
+*.wrl    linguist-detectable=false
+*.step   linguist-detectable=false
+*.LIB    linguist-detectable=false
