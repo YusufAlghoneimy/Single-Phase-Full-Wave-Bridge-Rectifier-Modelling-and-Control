@@ -124,7 +124,6 @@ Arduino Uno shield. The ground plane stops at the optocouplers, and no copper cr
 
 <table>
 <tr>
-<td width="50%"><img src="kicad/images/pcb_3d.png" alt="3D view of the shield"><br>3D view</td>
 <td width="50%"><img src="kicad/images/Screenshot_2.png" alt="Shield in the KiCad PCB editor"><br>KiCad layout</td>
 </tr>
 <tr>
