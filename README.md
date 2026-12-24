@@ -72,10 +72,11 @@ V_{dc} = \frac{V_m}{\pi}(1+\cos\alpha) \qquad\qquad V_{rms} = V_m\sqrt{\frac{\pi
 
 At 90° the average is exactly half of its value at 0°, while the RMS value falls more slowly. The original derivation is in [`docs/hand_analysis.jpg`](docs/hand_analysis.jpg).
 
-## The circuit
+## Kicad & Proteus model circuits
 
 <p align="center"><img src="kicad/images/kicad_schematic.png" alt="KiCad schematic: full wave rectifier, zero crossing circuit and Arduino Uno" width="100%"></p>
 <p align="center"><sub>KiCad schematic, revision 3.0. FWR is the SCR bridge, ZCR the zero crossing circuit and µC the Arduino. A vector version is in <a href="kicad/images/kicad_schematic.pdf"><code>kicad_schematic.pdf</code></a>.</sub></p>
+<img width="1616" height="896" alt="image" src="https://github.com/user-attachments/assets/80057ce1-e348-4d55-8839-6627b0ee328a" />
 
 | Part | Value | Why |
 |:--|:--|:--|
