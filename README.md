@@ -123,14 +123,28 @@ The gates stay on from the firing angle until 140°. An SCR that does not latch 
 Arduino Uno shield. The ground plane stops at the optocouplers, and no copper crosses the gap between the two sides.
 
 <table>
-<tr>
-<td width="50%"><img src="kicad/images/Screenshot_2.png" alt="Shield in the KiCad PCB editor"><br>KiCad layout</td>
-</tr>
-<tr>
-<td><img src="kicad/images/pcb_top.png" alt="Top copper"><br>Top copper</td>
-<td><img src="kicad/images/pcb_bottom.png" alt="Bottom copper"><br>Bottom copper, seen from below</td>
-</tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="kicad/images/Screenshot_2.png" alt="Shield in the KiCad PCB editor"><br>
+      KiCad layout
+    </td>
+    <td width="50%" align="center">
+      <img src="kicad/images/Screenshot_3.png" alt="Shield in the KiCad PCB editor"><br>
+      PCB
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="kicad/images/pcb_top.png" alt="Top copper"><br>
+      Top copper
+    </td>
+    <td width="50%" align="center">
+      <img src="kicad/images/pcb_bottom.png" alt="Bottom copper"><br>
+      Bottom copper, seen from below
+    </td>
+  </tr>
 </table>
+
 
 Header J3 carries +AC, −AC, VO+ and VO−. J4 carries the zero crossing pulse, one gate signal and ground, for probing.
 
